@@ -2,6 +2,8 @@
 
 An animated, zero-dependency Python terminal ASCII Christmas tree builder with 24-bit TrueColor rendering.
 
+https://github.com/user-attachments/assets/7991d40b-8079-4214-a1b0-332461e9302a
+
 ## Styles
 
 - **`3d` (default):** Z-buffered rotating 3D volumetric multi-tiered evergreen tree with frosted snow-dusted branch tips, glowing 5-pointed golden star topper, spiraling crimson ribbon garland, twinkling lights & glass ornaments, circular icy-blue shimmering snow floor, and four wrapped 3D gift boxes orbiting the base.
